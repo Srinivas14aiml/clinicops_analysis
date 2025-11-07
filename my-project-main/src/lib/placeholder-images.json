@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "landing-page",
+      "description": "A serene hospital ward",
+      "imageUrl": "https://picsum.photos/seed/landing/1920/1080",
+      "imageHint": "hospital ward"
+    },
+    {
+      "id": "patient-1",
+      "description": "Patient avatar",
+      "imageUrl": "https://picsum.photos/seed/p1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "patient-2",
+      "description": "Patient avatar",
+      "imageUrl": "https://picsum.photos/seed/p2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "patient-3",
+      "description": "Patient avatar",
+      "imageUrl": "https://picsum.photos/seed/p3/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "patient-4",
+      "description": "Patient avatar",
+      "imageUrl": "https://picsum.photos/seed/p4/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "physician-1",
+      "description": "Physician avatar",
+      "imageUrl": "https://picsum.photos/seed/d1/100/100",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "physician-2",
+      "description": "Physician avatar",
+      "imageUrl": "https://picsum.photos/seed/d2/100/100",
+      "imageHint": "nurse portrait"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "woman portrait"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%; /* Near Black */
+    --foreground: 140 10% 95%;
+    --card: 140 40% 12%; /* Darker card for contrast */
+    --card-foreground: 140 10% 95%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 140 10% 95%;
+    --primary: 140 45% 55%; /* Mist Green */
+    --primary-foreground: 140 10% 5%;
+    --secondary: 140 30% 25%;
+    --secondary-foreground: 140 10% 95%;
+    --muted: 140 30% 25%;
+    --muted-foreground: 140 10% 65%;
+    --accent: 145 50% 60%; /* Lighter Mist Green */
+    --accent-foreground: 140 10% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 140 30% 20%;
+    --input: 140 30% 20%;
+    --ring: 140 45% 55%;
+    --chart-1: 140 45% 55%;
+    --chart-2: 145 50% 45%;
+    --chart-3: 140 30% 65%;
+    --chart-4: 145 35% 45%;
+    --chart-5: 150 40% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 4%; /* Near Black */
+    --foreground: 140 10% 95%;
+    --card: 140 40% 12%; /* Darker card for contrast */
+    --card-foreground: 140 10% 95%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 140 10% 95%;
+    --primary: 140 45% 55%; /* Mist Green */
+    --primary-foreground: 140 10% 5%;
+    --secondary: 140 30% 25%;
+    --secondary-foreground: 140 10% 95%;
+    --muted: 140 30% 25%;
+    --muted-foreground: 140 10% 65%;
+    --accent: 145 50% 60%; /* Lighter Mist Green */
+    --accent-foreground: 140 10% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 140 30% 20%;
+    --input: 140 30% 20%;
+    --ring: 140 45% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
